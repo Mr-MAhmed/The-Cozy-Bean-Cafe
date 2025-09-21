@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Bean Cafe POS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-container">
+        <img src="logo.png" alt="Cafe Logo" class="logo">
+        <h2>The Cozy Bean Cafe</h2>
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <div style="position: relative;">
+            <input type="password" id="password" placeholder="Enter password">
+            <span id="togglePassword"
+                style="position:absolute; right:25px; top:50%; transform:translateY(-50%); cursor:pointer;">👁</span>
+        </div>
+        <button onclick="login()">Login</button>
+        <p id="loginMessage"></p>
+    </div>
+
+    <!-- POS App -->
+    <div id="posApp" style="display:none;">
+        <div class="header">
+            <img src="logo.png" alt="Cafe Logo" class="logo">
+            <h1>The Cozy Bean Cafe</h1>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <div class="main-container">
+            <!-- Menu -->
+            <div class="menu">
+                <h2>Menu</h2>
+                <div id="menuItems"></div>
+            </div>
+
+            <!-- Cart -->
+            <div class="cart">
+                <h2>Cart</h2>
+                <label>Table Number: <input type="text" id="tableNumber" placeholder="Enter Table No."></label>
+                <table id="cartTable">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartItems"></tbody>
+                </table>
+                <h3 id="totalAmount">Total: ৳0</h3>
+                <button onclick="printBill()">Checkout & Print</button>
+            </div>
+
+            <!-- Admin Panel -->
+            <div class="admin-panel">
+                <h2>Admin Panel</h2>
+
+                <h3>Update Menu Price</h3>
+                <select id="updatePriceSelect"></select>
+                <input type="number" id="updatePriceInput" placeholder="New Price">
+                <button onclick="updateMenuPrice()">Update Price</button>
+                
+                <!-- Add Item -->
+                <h3>Add New Menu Item</h3>
+                <input type="text" id="newItemName" placeholder="Item Name">
+                <input type="number" id="newItemPrice" placeholder="Price">
+                <button onclick="addMenuItem()">Add Item</button>
+
+                <!-- Remove Item -->
+                <h3>Remove Menu Item</h3>
+                <select id="removeItemSelect"></select>
+                <button onclick="removeMenuItem()">Remove Item</button>
+
+                <!-- Checkout History -->
+                <h3>Checkout History
+                    <button class="clear-history" onclick="clearHistory()">Clear History</button>
+                </h3>
+                <table id="historyTable">
+                    <thead>
+                        <tr>
+                            <th>Table</th>
+                            <th>Date</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyBody"></tbody>
+                </table>
+
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

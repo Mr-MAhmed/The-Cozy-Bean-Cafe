@@ -1,0 +1,148 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url("bg.image.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    width: 150px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    background: #db824b;
+    color: white;
+}
+
+.logout-btn {
+    background: rgb(3, 3, 3);
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container {
+    text-align: center;
+    margin-top: 200px;
+}
+
+.login-container input {
+    display: block;
+    margin: 8px auto;
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 14px;
+    margin: 5px;
+    background: #966c52;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ce6626;
+}
+
+.main-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.menu,
+.cart {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 45%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#menuItems button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+}
+
+.admin-panel {
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    max-width: 800px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.admin-panel h2,
+.admin-panel h3 {
+    margin-top: 10px;
+    color: #333;
+}
+
+.admin-panel input,
+.admin-panel select {
+    margin: 5px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#historyTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#historyTable th,
+#historyTable td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+}
+
+/* Clear History button inside header */
+.admin-panel h3 button.clear-history {
+    float: right;
+    background: #000000;
+    /* Red color for warning */
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.admin-panel h3 button.clear-history:hover {
+    background: #ee0404;
+}
+
+.admin-panel input, .admin-panel select, .admin-panel button {
+    margin: 5px;
+    padding: 8px;
+    border-radius: 5px;
+}
